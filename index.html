@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+
+  <h1 id="message"></h1>
+
+  <script>
+    // プレミアム会員なら true、一般会員なら false
+    const isPremium = true;
+
+    // if文で条件分岐して、DOM操作で画面を書き換える
+    if (isPremium === true) {
+      document.getElementById("message").textContent = "プレミアム会員様、こんにちは！";
+    } else {
+      document.getElementById("message").textContent = "ゲスト様、こんにちは！";
+    }
+  </script>
+</body>
+
+</html>
